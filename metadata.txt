@@ -1,8 +1,7 @@
 Usecase: ingame, obs-overlay
 Name: InGame2 (milk)
 Version: 1.1.3
-Author: Dartandr
-redesign: Sometim (milk)
+Author: Dartandr, Sometim(rework design)
 CompatibleWith: gosu, tosu
 Resolution: 420x140
-authorLinks: https://github.com/Dartandr
+authorLinks: https://github.com/Dartand, https://github.com/Sometim112
